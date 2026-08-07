@@ -9,39 +9,97 @@
 <body>
     <header>
         <nav>
+            <a href="index.html" class="nav-logo">
+                <span class="nav-logo-icon">K</span>
+                Kamil
+            </a>
             <ul>
-                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="pages/about.html">About</a></li>
                 <li><a href="pages/projects.html">Projects</a></li>
-                <li><a href="pages/contact.html">Contact</a></li>
+                <li><a href="pages/contact.html" class="nav-cta">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
         <section class="hero">
-            <h1>Welcome to My Portfolio</h1>
-            <p>Hi, I am a beginner web developer learning HTML and CSS. This portfolio showcases my journey and the projects I am building as I grow my skills.</p>
-            <a href="pages/projects.html" class="cta-button">View My Projects</a>
+            <div class="hero-content">
+                <span class="hero-eyebrow">Beginner Web Developer</span>
+                <h1>Hi, I am <span class="gradient-text">Kamil</span>. I build things for the web.</h1>
+                <p class="hero-description">I am a beginner web developer learning HTML and CSS. This portfolio showcases my journey and the projects I am building as I grow my skills.</p>
+                <div class="hero-buttons">
+                    <a href="pages/projects.html" class="btn btn-primary">View My Projects</a>
+                    <a href="pages/about.html" class="btn btn-secondary">Learn About Me</a>
+                </div>
+            </div>
+            <div class="hero-graphic">
+                <div class="profile-placeholder">
+                    <div class="profile-placeholder-inner">K</div>
+                </div>
+                <span class="floating-badge">HTML5</span>
+                <span class="floating-badge">CSS3</span>
+                <span class="floating-badge">Learning</span>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number">6</span>
+                    <span class="stat-label">Days Learning</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">Projects Built</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">2</span>
+                    <span class="stat-label">Technologies</span>
+                </div>
+            </div>
         </section>
 
         <section class="featured-projects">
-            <h2>Featured Projects</h2>
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <a href="pages/projects.html" class="btn btn-secondary btn-sm">View All</a>
+            </div>
             <div class="project-cards">
                 <article class="project-card">
-                    <h3>Project One</h3>
-                    <p>A simple landing page built with HTML and CSS.</p>
+                    <div class="project-card-image">Project Thumbnail</div>
+                    <div class="project-card-content">
+                        <h3>Project One</h3>
+                        <p>A simple landing page built with HTML and CSS.</p>
+                        <div class="project-card-actions">
+                            <a href="pages/projects.html" class="btn btn-primary btn-sm">View Demo</a>
+                            <a href="#" class="btn btn-secondary btn-sm">GitHub</a>
+                        </div>
+                    </div>
                 </article>
                 <article class="project-card">
-                    <h3>Project Two</h3>
-                    <p>A responsive webpage with a navigation menu.</p>
+                    <div class="project-card-image">Project Thumbnail</div>
+                    <div class="project-card-content">
+                        <h3>Project Two</h3>
+                        <p>A responsive webpage with a navigation menu.</p>
+                        <div class="project-card-actions">
+                            <a href="pages/projects.html" class="btn btn-primary btn-sm">View Demo</a>
+                            <a href="#" class="btn btn-secondary btn-sm">GitHub</a>
+                        </div>
+                    </div>
                 </article>
                 <article class="project-card">
-                    <h3>Project Three</h3>
-                    <p>A contact form with clean styling.</p>
+                    <div class="project-card-image">Project Thumbnail</div>
+                    <div class="project-card-content">
+                        <h3>Project Three</h3>
+                        <p>A contact form with clean styling.</p>
+                        <div class="project-card-actions">
+                            <a href="pages/projects.html" class="btn btn-primary btn-sm">View Demo</a>
+                            <a href="#" class="btn btn-secondary btn-sm">GitHub</a>
+                        </div>
+                    </div>
                 </article>
             </div>
-            <a href="pages/projects.html" class="view-all">View All Projects</a>
         </section>
 
         <section class="learning-timeline">
@@ -70,7 +128,36 @@
     </main>
 
     <footer>
-        <p>&copy; 2026 Portfolio Version 1. Built with HTML and CSS.</p>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo">
+                    <span class="nav-logo-icon">K</span>
+                    Kamil
+                </a>
+                <p>A beginner web developer on a journey to master the art of building beautiful, functional websites.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pages/about.html">About</a></li>
+                    <li><a href="pages/projects.html">Projects</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#" aria-label="GitHub">GH</a></li>
+                    <li><a href="#" aria-label="LinkedIn">LI</a></li>
+                    <li><a href="#" aria-label="Twitter">TW</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Portfolio Version 1. Built with HTML and CSS.</p>
+            <a href="#" class="back-to-top">Back to top &uarr;</a>
+        </div>
     </footer>
 </body>
 </html>

@@ -9,20 +9,31 @@
 <body>
     <header>
         <nav>
+            <a href="../index.html" class="nav-logo">
+                <span class="nav-logo-icon">K</span>
+                Kamil
+            </a>
             <ul>
                 <li><a href="../index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
+                <li><a href="about.html" aria-current="page">About</a></li>
                 <li><a href="projects.html">Projects</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="nav-cta">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
         <section class="about-me">
-            <h1>About Me</h1>
-            <p>My name is Kamil. I am a beginner web developer who is passionate about learning how to build websites. I started my coding journey recently and I am excited to grow my skills every day.</p>
-            <p>I enjoy solving problems and creating things that people can use. Web development allows me to combine creativity with logic, and I find that very rewarding.</p>
+            <div class="about-profile">
+                <div class="about-profile-circle">
+                    <div class="about-profile-inner">K</div>
+                </div>
+            </div>
+            <div class="about-content">
+                <h1>About Me</h1>
+                <p>My name is Kamil. I am a beginner web developer who is passionate about learning how to build websites. I started my coding journey recently and I am excited to grow my skills every day.</p>
+                <p>I enjoy solving problems and creating things that people can use. Web development allows me to combine creativity with logic, and I find that very rewarding.</p>
+            </div>
         </section>
 
         <section class="biography">
@@ -34,11 +45,11 @@
         <section class="skills">
             <h2>Skills</h2>
             <ul class="skills-list">
-                <li>HTML5 - Creating structured web pages</li>
-                <li>CSS3 - Styling and layout</li>
-                <li>Problem solving - Breaking down tasks into steps</li>
-                <li>Research - Finding solutions online</li>
-                <li>Time management - Planning my learning schedule</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Problem Solving</li>
+                <li>Research</li>
+                <li>Time Management</li>
             </ul>
         </section>
 
@@ -56,7 +67,36 @@
     </main>
 
     <footer>
-        <p>&copy; 2026 Portfolio Version 1. Built with HTML and CSS.</p>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="../index.html" class="nav-logo">
+                    <span class="nav-logo-icon">K</span>
+                    Kamil
+                </a>
+                <p>A beginner web developer on a journey to master the art of building beautiful, functional websites.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#" aria-label="GitHub">GH</a></li>
+                    <li><a href="#" aria-label="LinkedIn">LI</a></li>
+                    <li><a href="#" aria-label="Twitter">TW</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Portfolio Version 1. Built with HTML and CSS.</p>
+            <a href="#" class="back-to-top">Back to top &uarr;</a>
+        </div>
     </footer>
 </body>
 </html>
